@@ -1,6 +1,6 @@
 # Best UK IPTV Free Trial: Test Before You Pay (Updated 2026 Guide)
 
-** Discover the best UK IPTV free trial options for 2026. Compare providers, trial features, streaming quality, pricing and device compatibility before subscribing.
+Discover the best UK IPTV free trial options for 2026. Compare providers, trial features, streaming quality, pricing and device compatibility before subscribing.
 
 ## Quick Answer (TL;DR)
 
